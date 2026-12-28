@@ -1,4 +1,4 @@
-## Hey everyone 👋
+## Heyo 👋
 
 # I'm Alexis 
 
