@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 150" role="img" aria-label="Socials: LinkedIn">
+  <style>
+    text { font-family: "Segoe UI", -apple-system, "Helvetica Neue", Arial, sans-serif; fill: #e8eef6 }
+  </style>
+  <!-- panel background and divider -->
+  <rect x="1" y="1" width="878" height="148" rx="10" fill="#101a28" stroke="#385071" stroke-width="2"/>
+  <path d="M1 72H879" stroke="#385071" stroke-width="2"/>
+  <text x="440" y="48" text-anchor="middle" font-size="30" font-weight="700">Socials</text>
+  <text x="440" y="120" text-anchor="middle" font-size="24" font-weight="600" style="fill:#7fb5ff">LinkedIn ↗</text>
+</svg>
