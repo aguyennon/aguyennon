@@ -1,19 +1,15 @@
-## Heyo 👋
+<!-- each panel is an image; the <a> around it makes the whole panel clickable -->
+<a href="https://anytimerewind.com">
+  <img src="assets/anytimerewind.svg" width="100%" alt="Ongoing projects. AnytimeRewind: Spotify Wrapped-style stats any time of year, with top artists and songs, trends and playlist tools built on your own listening history. Stack: Python, SQLite, Streamlit. Visit anytimerewind.com.">
+</a>
 
-# I'm Alexis 
+<!-- links to its own image until the editor has a repo -->
+<a href="assets/code-editor.svg">
+  <img src="assets/code-editor.svg" width="100%" alt="Code editor, starting soon: a graphical code editor written from scratch, and how I'm learning Rust. Stack: Rust, egui.">
+</a>
 
----
+<!-- next project panel goes here -->
 
-### 🔨 Currently working on
-
-| Project | What it is | Stack |
-|---|---|---|
-| [**AnytimeRewind**](https://github.com/aguyennon/anytimerewind) | Check your Spotify Wrapped-style stats any time of year: top artists and songs, trends, and playlist tools built on your own listening history | Python · SQLite · Streamlit |
-| **Code editor** *(starting soon)* | A graphical code editor written from scratch | Rust · egui |
-
-### 🌱 Currently learning
-
-- **Rust**, through building my very own IDE
-
-
-📫 Reach me on [LinkedIn](https://www.linkedin.com/in/alexis-guyennon-3854aa328)
+<a href="https://www.linkedin.com/in/alexis-guyennon-3854aa328">
+  <img src="assets/socials.svg" width="100%" alt="Socials: LinkedIn">
+</a>
