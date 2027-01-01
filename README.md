@@ -9,6 +9,4 @@
   <img src="assets/socials.svg" width="100%" alt="Socials: LinkedIn">
 </a>
 
-<a href="guyennon.alexis@gmail.com">
-  <img src="assets/socials.svg" width="100%" alt="Socials: Gmail">
-</a>
+
